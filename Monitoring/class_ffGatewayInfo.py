@@ -13,7 +13,7 @@
 #                                                                                               #
 #################################################################################################
 #                                                                                               #
-#   Copyright (C) 2025  Freifunk Stuttgart e.V.                                                 #
+#   Copyright (C) 2025-2026  Freifunk Stuttgart e.V.                                            #
 #                                                                                               #
 #   This program is free software: you can redistribute it and/or modify it under the terms     #
 #   of the GNU General Public License as published by the Free Software Foundation, either      #
@@ -920,7 +920,8 @@ class ffGatewayInfo:
         for GwName in sorted(self.__GatewayDict):
             if GwName in GwIgnoreList or GwName in ['gw04n05']:
                 print('... %s ... ignored.\n' % (GwName))
-            elif len(self.__GatewayDict[GwName]['BatmanSegments']) > 0:
+
+            elif len(self.__GatewayDict[GwName]['DnsSegments']) > 0:
                 ConnectionCount = 0
 
                 for ffSeg in sorted(self.__GatewayDict[GwName]['BatmanSegments']):
